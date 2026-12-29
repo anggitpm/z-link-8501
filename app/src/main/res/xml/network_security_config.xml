@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ZTE MC8501 local web UI serves over HTTP on the LAN gateway (e.g. 192.168.0.1)
+  and supports user-configured manual LAN IPs. ModemConnectionManager enforces
+  that HTTP connections only target private/local IP addresses.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

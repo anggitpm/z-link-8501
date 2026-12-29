@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist interconnected "Z" signal link glyph inside adaptive safe zone -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,40L72,40L36,70L74,70"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="6.5" />
+    <!-- Subtle linked endpoint nodes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,40m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M72,40m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M74,70m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+    <!-- Minimalist 5G signal wave arcs above the top-right link node -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M62,31C67,27 74,27 79,31"
+        android:strokeColor="#CCFBF1"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.8" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M57,25.5C65,20 76,20 84,25.5"
+        android:strokeColor="#99F6E4"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+</vector>
